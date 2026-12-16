@@ -1,0 +1,17 @@
+{
+  "url": "https://travelogue.social/social/contacts",
+  "titolo": "Travelogue",
+  "viewport": {
+    "w": 1920,
+    "h": 911
+  },
+  "aree": [
+    {
+      "x": 718,
+      "y": 409,
+      "w": 178,
+      "h": 71,
+      "commento": "quando clicco, deve chiedrmi conferma"
+    }
+  ]
+}
